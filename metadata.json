@@ -1,0 +1,6 @@
+{
+  "name": "SHIELD AI",
+  "description": "Attack-Proof Company Knowledge Assistant. Trust Company Data. Block AI Attacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
